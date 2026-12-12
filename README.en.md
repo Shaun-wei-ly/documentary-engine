@@ -2,7 +2,7 @@
 
 An EDL-driven renderer for scientific film.
 
-![Sample](docs/still-sci-style.jpg)
+![Frame from the Paper VI video abstract](docs/still-papervi-c02.jpg)
 
 ## Problem
 
@@ -96,9 +96,11 @@ Render rate: ~0.3 s/frame at 960×540; ~1.2 s/frame at 1920×1080.
 | `SKILL.md` | Usage notes as an agent skill |
 | `examples/*.json` | Complete EDL examples |
 | `reference/thresholds.json` | Quantitative thresholds |
-| `reference/graphics-language.md` | Graphics and palette specification |
-| `docs/sci-style-breakdown.md` | Style provenance analysis |
-| Releases | Three sample films |
+| `reference/graphics-language.zh.md` | Graphics and palette specification |
+| `docs/sci-style-breakdown.zh.md` | Style provenance analysis |
+| `docs/grammar.zh.md` | Animation grammar |
+| `docs/aesthetic-brief.zh.md` | Aesthetic and style references (curated) |
+| Releases | Five sample films |
 
 ## Known limitations
 
