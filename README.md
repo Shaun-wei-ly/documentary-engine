@@ -88,6 +88,18 @@ python film.py all examples/sci-style.json --workers 2 --base-port 9620
 
 渲染速率：960×540 约 0.3 秒/帧；1920×1080 约 1.2 秒/帧。
 
+## 案例成片
+
+| 成片 | 时长 | 内容 |
+|---|---|---|
+| `voyager-final-v8.mp4` | 180 s | 《单程票》旅行者号 |
+| `galileo-final.mp4` | 180 s | 《伽利略号的最后一天》 |
+| `galileo-draft-final.mp4` | 180 s | 由 30 行剧本生成的草案版 |
+| `sci-style-final.mp4` | 16 s | 科研可视化风格样本 |
+| `demo-europa-final.mp4` | 40 s | 装配验证（木卫二） |
+
+风格工程与产线规范见 [studio-proof-film](https://github.com/Shaun-wei-ly/studio-proof-film)。
+
 ## 文件
 
 | 路径 | 内容 |
