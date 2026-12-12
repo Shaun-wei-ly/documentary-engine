@@ -1,3 +1,7 @@
+中文 | [English](README.en.md)
+
+---
+
 # documentary-engine
 
 分镜数据驱动的科学影像渲染引擎。
