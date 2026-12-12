@@ -114,6 +114,18 @@ Style engineering and pipeline specification: [studio-proof-film](https://github
 | `docs/aesthetic-brief.zh.md` | Aesthetic and style references (curated) |
 | Releases | Five sample films |
 
+## Style engineering
+
+Style is not a post-production adjustment but a set of checkable items inside the pipeline. Three layers:
+
+| Layer | Content | Location |
+|---|---|---|
+| Grammar | Shot types, duration distribution, transitions, subtitle tiers | `docs/grammar.zh.md` |
+| Specification | Palette, typography, graphics language, prohibitions | `reference/graphics-language.zh.md`, `reference/thresholds.json` |
+| Provenance | Where the style comes from; curated external references | `docs/sci-style-breakdown.zh.md`, `docs/aesthetic-brief.zh.md` |
+
+The full specification and palette live in [studio-proof-film](https://github.com/Shaun-wei-ly/studio-proof-film) (`spec/`, `grammar/`).
+
 ## Known limitations
 
 - Rendering depends on a Chromium browser and the DevTools protocol
