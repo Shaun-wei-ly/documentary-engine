@@ -114,6 +114,18 @@ python film.py all examples/sci-style.json --workers 2 --base-port 9620
 | `docs/aesthetic-brief.zh.md` | 审美与风格参考（外部资料整理） |
 | Releases | 五支样片 |
 
+## 风格工程
+
+风格不是事后调色，而是产线里可检查的条目。三层分工：
+
+| 层 | 内容 | 位置 |
+|---|---|---|
+| 语法 | 镜头类型、时长分布、转场、字幕层级 | `docs/grammar.zh.md` |
+| 规范 | 配色、排版、图形语言、禁止项 | `reference/graphics-language.zh.md`、`reference/thresholds.json` |
+| 源流 | 风格来源与外部参考整理 | `docs/sci-style-breakdown.zh.md`、`docs/aesthetic-brief.zh.md` |
+
+规范与调色板的完整版见 [studio-proof-film](https://github.com/Shaun-wei-ly/studio-proof-film)（`spec/`、`grammar/`）。
+
 ## 已知限制
 
 - 渲染依赖 Chromium 系浏览器与 DevTools 协议
