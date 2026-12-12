@@ -2,7 +2,7 @@
 
 分镜数据（EDL）驱动的科学影像渲染引擎。
 
-![示例](docs/still-sci-style.jpg)
+![Paper VI 视频摘要帧](docs/still-papervi-c02.jpg)
 
 ## 问题
 
@@ -96,9 +96,11 @@ python film.py all examples/sci-style.json --workers 2 --base-port 9620
 | `SKILL.md` | 作为 agent skill 使用时的说明 |
 | `examples/*.json` | 完整 EDL 示例 |
 | `reference/thresholds.json` | 量化阈值 |
-| `reference/图形语言.md` | 图形与配色规范 |
-| `docs/科研可视化风格拆解.md` | 风格来源分析 |
-| Releases | 三支样片 |
+| `reference/graphics-language.zh.md` | 图形与配色规范 |
+| `docs/sci-style-breakdown.zh.md` | 风格来源分析 |
+| `docs/grammar.zh.md` | 动画语法 |
+| `docs/aesthetic-brief.zh.md` | 审美与风格参考（外部资料整理） |
+| Releases | 五支样片 |
 
 ## 已知限制
 
