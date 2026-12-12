@@ -88,6 +88,18 @@ python film.py all examples/sci-style.json --workers 2 --base-port 9620
 
 Render rate: ~0.3 s/frame at 960×540; ~1.2 s/frame at 1920×1080.
 
+## Sample films
+
+| Film | Length | Content |
+|---|---|---|
+| `voyager-final-v8.mp4` | 180 s | *One-Way Ticket*, Voyager |
+| `galileo-final.mp4` | 180 s | *The Last Day of Galileo* |
+| `galileo-draft-final.mp4` | 180 s | Draft version generated from a 30-line script |
+| `sci-style-final.mp4` | 16 s | Scientific-visualization style sample |
+| `demo-europa-final.mp4` | 40 s | Assembly test (Europa) |
+
+Style engineering and pipeline specification: [studio-proof-film](https://github.com/Shaun-wei-ly/studio-proof-film).
+
 ## Files
 
 | Path | Content |
